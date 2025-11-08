@@ -1,0 +1,24 @@
+{
+  "name": "localloop-mvp",
+  "version": "1.0.0",
+  "description": "AI-powered neighborhood business referral network",
+  "main": "server/index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node server/index.js",
+    "frontend": "node server/frontend-server.js",
+    "init-db": "node server/init-db.js",
+    "start": "npm run init-db && echo '\n\n🚀 Starting servers...\n' && echo 'Run these commands in separate terminals:' && echo '  Terminal 1: npm run dev' && echo '  Terminal 2: npm run frontend'"
+  },
+  "keywords": ["ai", "referrals", "local-business"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.27.0",
+    "express": "^4.18.2",
+    "cors": "^2.8.5",
+    "better-sqlite3": "^9.2.2",
+    "dotenv": "^16.3.1"
+  }
+}
+
